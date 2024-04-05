@@ -1,7 +1,7 @@
 ### Project plan
 
 The paper that I'm working with is "Systems biology of industrial oxytetracycline 
-production in Streptomyces rimosus: the secrets  of a mutagenized hyperproducer". The main aim of their study was to compare the production of oxytetracycline between the wild-type strain _Streptomyces rimosus_ ATCC 10970 (R7) and the mutant hyperproducing strain _S. rimosus_ HP126 in a multiomics analysis. They also compared the wild-type strain to a novel chassis strain HP126 ∆v3 (DV3) that they created, which showed an enhanced production of the antibiotic bhimamycin.
+production in _Streptomyces rimosus_: the secrets  of a mutagenized hyperproducer" (https://doi.org/10.1186/s12934-023-02215-x). The main aim of their study was to compare the production of oxytetracycline between the wild-type strain _Streptomyces rimosus_ ATCC 10970 (R7) and the mutant hyperproducing strain _S. rimosus_ HP126 in a multiomics analysis. They also compared the wild-type strain to a novel chassis strain HP126 ∆v3 (DV3) that they created, which showed an enhanced production of the antibiotic bhimamycin.
 
 For this project, the goal is to - in a similar manner - perform transcriptomics and differential expression analyses of the R7 and HP126 strains. Before proceeding with the analyses, de novo assembly of the long reads and polishing with the short reads should be achieved. The function of each coding sequence is intended to be identified and directly traced back to the results that will be obtained from the transcriptomics.
 
