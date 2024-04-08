@@ -16,3 +16,7 @@ I expect to obtain a significant difference from the statistical test, possibly 
 ## Results
 
 ### Quality control
+_2024-04-07_
+
+### Trimming and QC
+_2024-04-08_
