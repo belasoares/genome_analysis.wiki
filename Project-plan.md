@@ -12,3 +12,7 @@ The mapping of the RNA reads will be done with the package BWA, which includes t
 ### Hypotheses
 
 I expect to obtain a significant difference from the statistical test, possibly due to the mutant strain experiencing a higher rate of expression than the wild-type strain. The expressions should differ the most among the genes that are responsible for the production of oxytetracycline. We should also be able to observe duplication of chromosomal regions and genomic rearrangements such as deletions and inversions.
+
+## Results
+
+### Quality control
