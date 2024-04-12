@@ -24,12 +24,12 @@ I expect to obtain a significant difference from the statistical test, possibly 
 
 ### Quality control
 _2024-04-07_
-FastQC of the raw DNA data from Illumina was performed. As expected, the quality drops towards the ends for all of the sequenced strains. However, the reverse reads had slightly worse results than the forward reads.
+FastQC of the raw DNA data from Illumina was performed. As expected, the quality dropped towards the ends for all of the sequenced strains. However, the reverse reads had slightly worse results than the forward reads.
 
 ### Trimming and QC
 _2024-04-08_
 Trimmomatic was used to trim the lower quality ends of the reads. The Phred quality score threshold (Q-score) was set to Q20, which is the standard 
-acceptable minimum quality. FastQC was performed once again of the trimmed DNA data.
+acceptable minimum quality. FastQC was performed once again of the trimmed DNA data. The lowest quality score of the HP126 data was at Q22 for the forward paired read and ~Q20 for the reverse paired read (with outliers ranging to Q19). For R7, the lowest score was at ~24Q for the forward paired read and ~20Q for the reverse paired read (ranging to Q19). 
 
 ### NanoPore assembly
 _2024-04-12_
