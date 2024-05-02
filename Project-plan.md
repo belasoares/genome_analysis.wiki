@@ -36,3 +36,9 @@ _2024-04-12_
 De novo assembly of the NanoPore DNA data was performed with Flye.
 
 ### Pilon
+_2024-04-24_
+Alignment of the raw NanoPore reads to the Flye assembly was performed with bwa, of which the output alignment was used as an input for Pilon together with the Flye assembly. 
+
+### QUAST
+_2024-05-02_
+The evaluation of the polished assembly was done with QUAST.
