@@ -41,4 +41,11 @@ Alignment of the raw NanoPore reads to the Flye assembly was performed with bwa,
 
 ### QUAST
 _2024-05-02_
-The evaluation of the polished assembly was done with QUAST.
+The evaluation of the polished assembly was done with QUAST. Some important metrics from the summary report:
+* Total number of bases in the assembly: 8772161
+* Total number of contigs in the assembly: 4
+* Length of the largest contig: 6996127
+* Reference length: 9619655
+* GC (%): 72.00
+* Reference GC: 71.93
+* N50: 6996127
