@@ -48,4 +48,5 @@ The evaluation of the polished HP126 assembly was done with QUAST. Some importan
 * Reference length: **9619655**
 * GC (%): **72.00**
 * Reference GC: **71.93**
-* N50: **6996127**
+* N50: **6996127*
+Within all the size categories between >= 0 bp and >= 50000 bp, there are 4 contigs that make up the entire assembly which suggests high contiguity. The largest contig is 6,996,127 bp, making up a large part of the genome which is in line with the assembly having a high contiguity and possibly also being of good quality. The assembly length (8,772,161 bp) is close to the reference length (9,619,655 bp), hopefully managing to capture the most relevant parts of the genome. The N50 statistics  
