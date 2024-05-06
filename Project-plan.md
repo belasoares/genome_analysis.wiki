@@ -49,8 +49,12 @@ The evaluation of the polished HP126 assembly was done with QUAST. Some importan
 * GC (%): **72.00**
 * Reference GC: **71.93**
 * Genome fraction (%): **90.953**
-* Duplication ratio: **1.003**
+* Largest alignment: **
+* Largest alignment: **6996127**
 * N50: **6996127**
 * L50: **1**
+* Misassemblies: **0**
+* Mismatches per 100 kbp: **0.18**
+* Indels per 100 kpb: **1.93**
 
-Within all the size categories between >= 0 bp and >= 50000 bp, there are 4 contigs that make up the entire assembly which suggests high contiguity. The largest contig is 6,996,127 bp, making up a large part of the genome which is in line with the assembly having a high contiguity and possibly also being of good quality. The assembly length (8,772,161 bp) is close to the reference length (9,619,655 bp) and hopefully managed to capture the most relevant parts of the genome, where ~91% of the reference genome is covered by the assembly. The N50 statistics represents the sequence length of the shortest contig that, along with other contigs, covers 50% of the total assembly length. In this case, N50 is represented by the largest contig 699,612,7 which indicates that this particular contig contains at least 50% of the total assembly length. L50 also confirms that one single contig managed to reach the N50 threshold.  
+Within all the size categories between >= 0 bp and >= 50000 bp, there are 4 contigs that make up the entire assembly which suggests high contiguity. The largest contig is 6,996,127 bp, making up a large part of the genome which is in line with the assembly having a high contiguity and possibly also being of good quality. The assembly length (8,772,161 bp) is close to the reference length (9,619,655 bp) and hopefully managed to capture the most relevant parts of the genome, where ~91% of the reference genome is covered by the assembly. The N50 statistics represents the sequence length of the shortest contig that, along with other contigs, covers 50% of the total assembly length. In this case, N50 is represented by the largest contig 699,612,7 which indicates that this particular contig contains at least 50% of the total assembly length. L50 also confirms that one single contig managed to reach the N50 threshold. The largest alignment covers 6,996,127 bp and matches the largest contig, indicating a close similarity to the reference genome.  
