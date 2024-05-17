@@ -60,7 +60,7 @@ Within all the size categories between >= 0 bp and >= 50000 bp, there are 4 cont
 
 ### Prokka
 _2024-05-15_
-The annotation of the HP126 genome assembly was performed with Prokka. Statistics related to the annotated features:
+The annotation of the HP126 genome assembly was performed with Prokka. Statistics related to the annotated features from HP126.txt (output file):
 * organism: **Streptomyces rimosus HP126**
 * contigs: **4**
 * bases: **8772161**
@@ -68,3 +68,5 @@ The annotation of the HP126 genome assembly was performed with Prokka. Statistic
 * rRNA: **21**
 * tRNA: **90**
 * tmRNA: **1**
+I compared the annotations from my genome assembly with the reference genome provided in the project folder. The GFF file for the reference genome was obtained here: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/218/735/GCA_024218735.1_ASM2421873v1/ 
+The fasta files of the genomes were visualized together with their corresponding GFF file in Artemis. A total of 8247 CDS have been identified in the reference genome, while only 7640 CDS were captured in my genome assembly.  
