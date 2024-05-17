@@ -22,11 +22,11 @@ I expect to obtain a significant difference from the statistical test, possibly 
 
 ## Results
 
-### Quality control
+### Quality control of DNA-seq
 _2024-04-07_
 FastQC of the raw DNA data from Illumina was performed. As expected, the quality dropped towards the ends for all of the sequenced strains. However, the reverse reads had slightly worse results than the forward reads.
 
-### Trimming and QC
+### Trimming and QC of DNA-seq
 _2024-04-08_
 Trimmomatic was used to trim the lower quality ends of the reads. The Phred quality score threshold (Q-score) was set to Q20, which is the standard 
 acceptable minimum quality. FastQC was performed once again of the trimmed DNA data. The lowest quality score of the HP126 data was at Q22 for the forward paired read and ~Q20 for the reverse paired read (with outliers ranging to Q19). For R7, the lowest score was at ~24Q for the forward paired read and ~20Q for the reverse paired read (ranging to Q19). 
@@ -70,3 +70,5 @@ The annotation of the HP126 genome assembly was performed with Prokka. Statistic
 * tmRNA: **1**
 
 I compared the annotations from my genome assembly with the reference genome provided in the project folder. The GFF file for the reference genome was obtained here: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/218/735/GCA_024218735.1_ASM2421873v1/. The fasta files of the genomes were visualized together with their corresponding GFF file in Artemis. A total of 8247 CDS have been identified in the reference genome, while only 7640 CDS were captured in my genome assembly. This was already expected since my genome assembly were of smaller length than the reference genome, which was discovered with QUAST as mentioned before. Whether the particular CDS that were captured actually contain most of the important genes that are involved in the hyperproduction of oxytetracycline, remains unclear until we perform the differential expression analysis. 
+
+### Quality control of RNA-seq
