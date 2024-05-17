@@ -74,5 +74,6 @@ I compared the annotations from my genome assembly with the reference genome pro
 ### Quality control of RNA-seq
 Quality control of the raw RNA data from Illumina was performed with FastQC. The overall quality of the reads were not perfect, but adequate to proceed with for the next analysis step. The RNA data were sequenced from three different samples of HP126 (A, B and C), and looked quite similar except for B and A where the quality dropped below a Phred score of 20 towards the 3' end of the reverse reads. Below, images of the quality statistics plots from the FastQC report of sample B is shown here as an example:
 
-![fastQC_B](https://github.com/belasoares/genome_analysis/assets/165164158/a57c8088-5397-4905-8427-f3b51c44ffc9)
+
+![fastQC_B](https://github.com/belasoares/genome_analysis/assets/165164158/de006d72-2cfe-4f61-b604-6efb4166ba67)
 
