@@ -76,5 +76,5 @@ Quality control of the raw RNA data from Illumina was performed with FastQC. The
 
 
 ![fastQC_B](https://github.com/belasoares/genome_analysis/assets/165164158/de006d72-2cfe-4f61-b604-6efb4166ba67)
-_Figure 3_. Quality assessment of the RNA forward reads. (A) Quality scores across all bases of the reads from sample B. (B) Sequence content across all bases of the reads. (C) GC distribution over all sequences, where the red curve represents GC count per read and the blue curve represents the theoretical distribution. 
+_Figure 3_. Quality assessment of the RNA forward reads. **(A)** Quality scores across all bases of the reads from sample B. **(B)** Sequence content across all bases of the reads. **(C)** GC distribution over all sequences, where the red curve represents GC count per read and the blue curve represents the theoretical distribution. 
 
