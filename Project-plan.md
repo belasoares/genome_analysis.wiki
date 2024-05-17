@@ -69,5 +69,5 @@ The annotation of the HP126 genome assembly was performed with Prokka. Statistic
 * tRNA: **90**
 * tmRNA: **1**
 
-I compared the annotations from my genome assembly with the reference genome provided in the project folder. The GFF file for the reference genome was obtained here: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/218/735/GCA_024218735.1_ASM2421873v1/ 
+I compared the annotations from my genome assembly with the reference genome provided in the project folder. The GFF file for the reference genome was obtained here: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/218/735/GCA_024218735.1_ASM2421873v1/. 
 The fasta files of the genomes were visualized together with their corresponding GFF file in Artemis. A total of 8247 CDS have been identified in the reference genome, while only 7640 CDS were captured in my genome assembly.  
