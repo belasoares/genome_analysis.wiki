@@ -72,10 +72,10 @@ The annotation of the HP126 genome assembly was performed with Prokka. Statistic
 I compared the annotations from my genome assembly with the reference genome provided in the project folder. The GFF file for the reference genome was obtained here: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/218/735/GCA_024218735.1_ASM2421873v1/. The fasta files of the genomes were visualized together with their corresponding GFF file in Artemis. A total of 8247 CDS have been identified in the reference genome, while only 7640 CDS were captured in my genome assembly. This was already expected since my genome assembly were of smaller length than the reference genome, which was discovered with QUAST as mentioned before. Whether the particular CDS that were captured actually contain most of the important genes that are involved in the hyperproduction of oxytetracycline, remains unclear until we perform the differential expression analysis. 
 
 ### Quality control of RNA-seq
-Quality control of the raw RNA data from Illumina was performed with FastQC. The overall quality of the reads were not perfect, but adequate to proceed with for the next analysis step. The RNA data were sequenced from three different samples of HP126 (A, B and C), and looked quite similar except for B and A where the quality dropped below a Phred score of 20 towards the 3' end of the reverse reads. Below, images of the quality statistics plots from the FastQC report (sample B) is shown here as an example:
+Quality control of the raw RNA data from Illumina was performed with FastQC. The overall quality of the reads were not perfect, but adequate to proceed with for the next analysis step. The RNA data were sequenced from three different samples of HP126 (A, B and C), and looked quite similar except for B and A where the quality dropped below a Phred score of 20 towards the 3' end of the reverse reads. Below, images of the quality statistics plots from the FastQC report of sample B is shown here as an example:
 
 ![Skärmbild 2024-05-18 003959](https://github.com/belasoares/genome_analysis/assets/165164158/a732160b-6d60-41bb-8268-8f48efedc7b8)
-_Figure 1_
+_Figure 1_. Quality assessment of the RNA forward reads. 
 
 ![Skärmbild 2024-05-18 004325](https://github.com/belasoares/genome_analysis/assets/165164158/a9df6cf9-6a74-4940-b042-3d4515e55c88)
 
