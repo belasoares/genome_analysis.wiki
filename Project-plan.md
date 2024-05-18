@@ -81,4 +81,6 @@ _Figure 3_. Quality assessment of the RNA forward reads from sample B. **(A)** Q
 The plot in (A) shows that the mean quality score falls between 32 and 36, which indicates that the reads are of high quality. (B) also shows us that the average quality per read is high. In (C), however, the nucleotide distribution is not steady across the plot. In (D), we can see that the GC counts per read is a bit skewed. Whether these observations are due to biological reasons or technical errors, is not something I can draw conclusions about due to limited knowledge. These reads will therefore not be pre-processed as the quality scores are high enough.
 
 ![FastQC_B_reverse](https://github.com/belasoares/genome_analysis/assets/165164158/5700d55f-0847-45bd-bd91-e583114fb03e)
-_Figure 4_. 
+_Figure 4_. Quality assessment of the RNA forward reads from sample B.
+
+
