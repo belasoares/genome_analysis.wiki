@@ -84,3 +84,5 @@ The plot in (A) shows that the mean quality score falls between 32 and 36, which
 _Figure 4_. Quality assessment of the RNA forward reads from sample B.
 
 In (A), we can see that the mean quality score drops below 20 towards the 3' end. The GC counts per read (D) is even more skewed than the forward reads. Results that look more like this would need to be pre-processed before proceeding with the analysis.
+
+
