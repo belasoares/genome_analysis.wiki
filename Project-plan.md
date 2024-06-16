@@ -90,5 +90,5 @@ _2024-05-20_
 Trimmomatic was used to trim the lower quality ends of the reads. The Phred quality score threshold (Q-score) was again set to Q20, while adjusting the MINLEN to 20 since the reads are between 25-75 bp. This is to ensure that reads which are less than 20 after being trimmed will be discarded and to also keep potentially meaningful reads that are at least 20 bp short.
 
 ![FastQC_B_reverse_trim](https://github.com/belasoares/genome_analysis/assets/165164158/891ebd4a-2ac2-49ab-ad76-4fac05b2e6b3)
-_Figure 5_. Quality assessment of the RNA reverse reads from sample B, after trimming.
+_Figure 5_. Quality assessment of the RNA reverse reads from sample B, after trimming. In plot (A), we can see that the mean quality score starts at 32 and heightens to 36 for the rest of the reads, which again indicates that they are high quality reads. Likewise in (B), the average quality per read is high and has the highest distribution at ~35. In (C), we can still see that the nucleotide distribution is not steady and a skewness of the GC counts per read in (D). Overall, they look acceptable to proceed with for the next analysis step.
  
