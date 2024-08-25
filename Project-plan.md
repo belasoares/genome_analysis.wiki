@@ -87,7 +87,7 @@ The plot in (A) shows that the mean quality score falls between 32 and 36, which
 ![FastQC_B_reverse](https://github.com/belasoares/genome_analysis/assets/165164158/5700d55f-0847-45bd-bd91-e583114fb03e)
 _Figure 4_. Quality assessment of the RNA reverse reads from sample B.
 
-In (A), we can see that the mean quality score drops below 20 towards the 3' end. The GC counts per read (D) is even more skewed than the forward reads. Results that look more like this would need to be pre-processed before proceeding with the analysis.
+In (A), we can see that the mean quality score drops below 20 towards the 3' end. The GC counts per read (D) is even more skewed than the forward reads. Results that look more like this would need to be pre-processed before proceeding with the analysis. Since the RNA mapping is supposed to be done with raw RNA reads, I will skip this step.
 
 ### Trimming and QC of RNA-seq
 _2024-05-20_
