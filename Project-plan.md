@@ -101,4 +101,4 @@ The raw RNA reads were mapped against a reference genome, which was the HP126 as
 
 ### Read count
 _2024_08_25_
-The RNA reads mapped against each gene was counted using HTSeq, where the output from the previous analysis step was used as an input. The .gff includes CDS (coding sequence) and an ID attribute, so the option -t <feature type> was set to CDS and -i <id attribute> was set to ID.
+The RNA reads mapped against each gene was counted using HTSeq, where the output from the previous analysis step was used as an input. The .gff file from the annotation step includes CDS (coding sequence) and an ID attribute, so the option -t <feature type> was set to CDS and -i <id attribute> was set to ID.
