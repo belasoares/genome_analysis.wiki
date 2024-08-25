@@ -32,7 +32,7 @@ _Figure 1._ Quality assessment of the DNA forward reads from sample A. **(A)** Q
 The plot in (A) shows that most of the quality scores fall between 38 and 20 with just a very few below 20. This indicates that the reads are of high quality. (B) also shows us that the average quality per read is high. In (C), the nucleotide distribution is steady across the plot. The last plot in (D) has only a slightly skewed GC counts per read. 
 
 ![FastQC_A_reverse](https://github.com/user-attachments/assets/40201eac-500d-443f-995e-9b529eef7742)
-_Figure 2._ Quality assessment of the RNA reverse reads from sample B.
+_Figure 2._ Quality assessment of the RNA reverse reads from sample A.
 
 In (A), we can see that the quality scores drop a lot more below 20 towards the 3' end. The rest of the plots in (B), (C) and (D) are similar to the plots in Figure 1 for the forward reads, and are overall of high quality. Since a lot more reads had a quality score below 20, these reads would need to be filtered out before including them in the genome assembly.
 
