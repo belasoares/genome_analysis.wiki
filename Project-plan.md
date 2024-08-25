@@ -24,7 +24,10 @@ I expect to obtain a significant difference from the statistical test, possibly 
 
 ### Quality control of DNA-seq
 _2024-04-07_
-Quality control of the raw DNA data from Illumina was performed with FastQC. As expected, the quality dropped towards the 3' ends for all of the sequenced strains. However, the reverse reads had slightly worse results than the forward reads.
+Quality control of the raw DNA data from Illumina was performed with FastQC. The DNA data were sequenced from three different samples of the HP126 and R7 strains each (A, B and C). As expected, the quality dropped towards the 3' ends for all of the sequenced strains. However, the reverse reads had slightly worse results than the forward reads. Below, images of the quality statistics plots from the FastQC report of sample A (HP126) is shown here as an example:
+
+![FastQC_A_forward](https://github.com/user-attachments/assets/7e2b1247-5367-4646-8855-404b8f290ac1)
+_Figure 1._ Quality assessment of the DNA forward reads from sample A. **(A)** Quality scores across all bases of the reads. The upper and lower whiskers represent the 90% and 10% points and the blue line indicates mean value. **(B)** Quality score distribution over all sequences (Phred score), where the curve represents the average quality per read. **(C)** Sequence content across all bases of the reads. **(D)** GC distribution over all sequences, where the red curve represents GC count per read and the blue curve represents the theoretical distribution. 
 
 ### Trimming and QC of DNA-seq
 _2024-04-08_
