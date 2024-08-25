@@ -25,15 +25,21 @@ I expect to obtain a significant difference from the statistical test, possibly 
 ### Quality control of DNA-seq
 _2024-04-07_
 Quality control of the raw DNA data from Illumina was performed with FastQC. The DNA data were sequenced from three different samples of the HP126 and R7 strains each (A, B and C). As expected, the quality dropped towards the 3' ends for all of the sequenced strains. However, the reverse reads had slightly worse results than the forward reads. Below, images of the quality statistics plots from the FastQC report of sample A (HP126) is shown here as an example:
-![FastQC_A_forward](https://github.com/user-attachments/assets/7e2b1247-5367-4646-8855-404b8f290ac1)
+
+![FastQC_A_forward](https://github.com/user-attachments/assets/ee576744-5b4b-489b-9e62-379874748a12)
 _Figure 1._ Quality assessment of the DNA forward reads from sample A. **(A)** Quality scores (Phred score) across all bases of the reads. The upper and lower whiskers represent the 90% and 10% points and the blue line indicates mean value. **(B)** Quality score distribution over all sequences, where the curve represents the average quality per read. **(C)** Sequence content across all bases of the reads. **(D)** GC distribution over all sequences, where the red curve represents GC count per read and the blue curve represents the theoretical distribution. 
 
-The plot in (A) shows that most of the quality scores fall between 38 and 20, with just a very few below 20. This indicates that the reads are of high quality. (B) also shows us that the average quality per read is high. In (C), the nucleotide distribution is steady across the plot. The last plot in (D) has only a slightly skewed GC counts per read. 
+The plot in (A) shows that most of the quality scores fall between 38 and 20 with just a very few below 20. This indicates that the reads are of high quality. (B) also shows us that the average quality per read is high. In (C), the nucleotide distribution is steady across the plot. The last plot in (D) has only a slightly skewed GC counts per read. 
+
+![FastQC_A_reverse](https://github.com/user-attachments/assets/40201eac-500d-443f-995e-9b529eef7742)
+_Figure 2._ Quality assessment of the RNA reverse reads from sample B.
+
+In (A), we can see that the quality scores drop a lot more below 20 towards the 3' end. The rest of the plots in (B), (C) and (D) are similar to the plots in Figure 1 for the forward reads, and are overall of high quality. Since a lot more reads had a quality score below 20, these reads would need to be filtered out before including them in the genome assembly.
 
 ### Trimming and QC of DNA-seq
 _2024-04-08_
 Trimmomatic was used to trim the lower quality ends of the reads. The Phred quality score threshold (Q-score) was set to Q20, which is the standard 
-acceptable minimum quality. FastQC was performed once again of the trimmed DNA data. The lowest quality score of the HP126 data was at Q22 for the forward paired read and ~Q20 for the reverse paired read (with outliers ranging to Q19). For R7, the lowest score was at ~24Q for the forward paired read and ~20Q for the reverse paired read (ranging to Q19). 
+acceptable minimum quality. FastQC was performed once again of the trimmed DNA data. The lowest quality score of the HP126 data was at Q22 for the forward paired read and ~Q20 for the reverse paired read (with outliers ranging to Q19). For R7, the lowest score was at ~24Q for the forward paired read and ~20Q for the reverse paired read (ranging to Q19).
 
 ### NanoPore assembly
 _2024-04-12_
