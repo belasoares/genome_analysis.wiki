@@ -97,3 +97,8 @@ In (A), we can see that the mean quality score drops below 20 towards the 3' end
 
 ### RNA mapping
 _2024-08-25_
+The raw RNA reads were mapped against a reference genome, which was the HP126 assembly in my case. First, the reference genome has to be indexed. The reads can then be mapped against the reference genome using the BWA-mem algorithm. The sequence lengths of the RNA reads are between 25-75, where a majority of them range between around 70-76 bp according to the Sequence Length Distribution graph from the FastQC report. This was the case for all of the strains. The BWA-mem algorithm is designed for reads ranging from 70, and is generally recommended as it has a better performance than BWA-backtrack. Since most of the reads were of the desired length, it was decided to use BWA-mem in the analysis.
+
+### Read count
+_2024_08_25_
+The RNA reads mapped against each gene was counted using HTSeq, where the output from the previous analysis step was used as an input. The .gff includes CDS (coding sequence) and an ID attribute, so the option -t <feature type> was set to CDS and -i <id attribute> was set to ID.
