@@ -93,11 +93,7 @@ The plot in (A) shows that the mean quality score falls between 32 and 36, which
 ![FastQC_B_reverse](https://github.com/belasoares/genome_analysis/assets/165164158/5700d55f-0847-45bd-bd91-e583114fb03e)
 _Figure 4_. Quality assessment of the RNA reverse reads from sample B.
 
-In (A), we can see that the mean quality score drops below 20 towards the 3' end. The GC counts per read (D) is even more skewed than the forward reads. Results that look more like this would need to be pre-processed before proceeding with the analysis. Since the RNA mapping is supposed to be done with raw RNA reads, I will skip this step.
+In (A), we can see that the mean quality score drops below 20 towards the 3' end. The GC counts per read (D) is even more skewed than the forward reads. Results that look more like this would probably need to be pre-processed before proceeding with the next analysis step. Since the RNA mapping is supposed to be done with raw RNA reads, I will skip this step.
 
-### Trimming and QC of RNA-seq
-_2024-05-20_
-Trimmomatic was used to trim the lower quality ends of the reads. The Phred quality score threshold (Q-score) was again set to Q20, while adjusting the MINLEN to 20 since the reads are between 25-75 bp. This is to ensure that reads which are less than 20 after being trimmed will be discarded and to also keep potentially meaningful reads that are at least 20 bp short.
-
-![FastQC_B_reverse_trim](https://github.com/belasoares/genome_analysis/assets/165164158/891ebd4a-2ac2-49ab-ad76-4fac05b2e6b3)
-_Figure 5_. Quality assessment of the RNA reverse reads from sample B, after trimming. In plot (A), we can see that the mean quality score starts at 32 and heightens to 36 for the rest of the reads, which shows that there are only high quality reads now. Likewise in (B), the average quality per read is high and has the highest distribution at ~35. In (C), we can still see that the nucleotide distribution is not steady and a skewness of the GC counts per read in (D). Overall, they look acceptable for the next analysis step. 
+### RNA mapping
+_2024-08-25_
