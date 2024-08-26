@@ -108,6 +108,7 @@ _2024_08_25_
 The output from the HTSeq analysis (count data) were .txt files that were downloaded locally and read into R studio. The data was prepared for a differential expression analysis with the package DESeq2. The different conditions were "mutant" and "wildtype", representing HP126 and R7 respectively. A DEseq dataset object was created, using the count data that was merged into a list, column names and the different conditions in the DESeqDataSetFromMatrix function. This object was used as an input for the dds function and the DESeq2 analysis could be performed. A few of the first genes had 0 counts, so the head of the results were printed ordered by the p-value just to get an idea of what some of the most important differences may look like:
 
 ![image](https://github.com/user-attachments/assets/9bdad38c-f85f-4fa2-adfb-0d8de6d3dbf7)
+
 _Figure 6_. 
 Output from printing the results using the head function, which returns the six first rows. 
 
@@ -116,4 +117,5 @@ Here, we are mainly interested in the log2FoldChange and pvalue columns. The log
 A volcano plot was also conducted in R to visualize the genes.
 
 ![image](https://github.com/user-attachments/assets/3e0c6bcd-0878-4d56-a5c5-7250f29dc14b)
+
 _Figure 7._
