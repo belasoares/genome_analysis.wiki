@@ -39,7 +39,11 @@ In (A), we can see that the quality scores drop a lot more below 20 towards the 
 ### Trimming and QC of DNA-seq
 _2024-04-08_
 Trimmomatic was used to trim the lower quality ends of the reads. The Phred quality score threshold (Q-score) was set to Q20, which is the standard 
-acceptable minimum quality. FastQC was performed once again of the trimmed DNA data. The lowest quality score of the HP126 data was at Q22 for the forward paired read and ~Q20 for the reverse paired read (with outliers ranging to Q19). For R7, the lowest score was at ~24Q for the forward paired read and ~20Q for the reverse paired read (ranging to Q19).
+acceptable minimum quality. The arguments LEADING and TRAILING was therefore set to 20, where the former removes low quality bases from the beginning and the latter removes low quality bases from the end. SLIDINGWINDOW:<windowSize>:<requiredQuality> cuts the average quality that is within a specific window, which was set to 4:20. The <windowSize> is the number of bases that the trimming should average across and 4 seemed like a reasonable number, as it should not be too high so we can actually manage to remove the very few reads that are of low quality. MINLEN was set to 100, 
+
+FastQC was performed once again of the trimmed DNA data. The lowest quality score of the HP126 data was at Q22 for the forward paired read and ~Q20 for the reverse paired read (with outliers ranging to Q19). For R7, the lowest score was at ~24Q for the forward paired read and ~20Q for the reverse paired read (ranging to Q19).
+
+
 
 ### NanoPore assembly
 _2024-04-12_
