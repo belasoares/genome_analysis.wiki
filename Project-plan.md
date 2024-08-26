@@ -70,9 +70,9 @@ Within all the size categories between >= 0 bp and >= 50000 bp, there are 4 cont
 
 ### Prokka
 _2024-05-15_
-The annotation of the HP126 genome assembly was performed with Prokka. Statistics related to the annotated features from HP126.txt (output file):
+The annotation of the HP126 genome assembly was performed with Prokka. The --prefix argument allows you to add a filename output prefix, --genus allows you to add the genus, --species the species name, --strain the strain name (HP126) and --usegenus to use genus-specific BLAST databases. Statistics related to the annotated features from HP126.txt (output file):
 * organism: **Streptomyces rimosus HP126**
-* contigs: **4**
+* contigs: **4** 
 * bases: **8772161**
 * CDS: **7640**
 * rRNA: **21**
