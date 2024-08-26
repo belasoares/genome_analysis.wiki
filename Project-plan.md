@@ -124,3 +124,4 @@ The red line is supposed to represent the significance threshold 0.05, so any da
 
 ### Synteny comparison
 _2024_08_26_
+Synteny comparison between the mutant assembly (HP126) and the wild-type reference genome (R7) was done using BLAST and visualizing it in Artemis Comparison Tool (ACT). Since I already have a refernece genome which was provided in the project folder, I could create my own BLAST database from this reference genome. The command makeblastdb was used to do this and specifying the argument -dbtype nuc with nucl, as we want to compare the nucleotide sequences using nBLAST. Then, nBLAST was run, where the argument -query took my mutant assembly, -db took the reference database, -outfmt took 6 which tab-separated rows and columns in a text file.  
