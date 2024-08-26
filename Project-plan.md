@@ -39,19 +39,15 @@ In (A), we can see that the quality scores drop a lot more below 20 towards the 
 ### Trimming and QC of DNA-seq
 _2024-04-08_
 Trimmomatic was used to trim the lower quality ends of the reads. The Phred quality score threshold (Q-score) was set to Q20, which is the standard 
-acceptable minimum quality. The arguments LEADING and TRAILING was therefore set to 20, where the former removes low quality bases from the beginning and the latter removes low quality bases from the end. SLIDINGWINDOW:<windowSize>:<requiredQuality> cuts the average quality that is within a specific window, which was set to 4:20. The <windowSize> is the number of bases that the trimming should average across and 4 seemed like a reasonable number, as it should not be too high so we can actually manage to remove the very few reads that are of low quality. MINLEN was set to 100, 
-
-FastQC was performed once again of the trimmed DNA data. The lowest quality score of the HP126 data was at Q22 for the forward paired read and ~Q20 for the reverse paired read (with outliers ranging to Q19). For R7, the lowest score was at ~24Q for the forward paired read and ~20Q for the reverse paired read (ranging to Q19).
-
-
+acceptable minimum quality. The arguments LEADING and TRAILING was therefore set to 20, where the former removes low quality bases from the beginning and the latter removes low quality bases from the end. SLIDINGWINDOW:<windowSize>:<requiredQuality> cuts the average quality that is within a specific window, which was set to 4:20. The <windowSize> is the number of bases that the trimming should average across and 4 seemed like a reasonable number, as it should not be too high so we can actually manage to remove the very few reads that are of low quality. MINLEN was set to 100, as we want the minimum length of the reads to allow for more overlap between sequences and increase contiguity in our future assembly. FastQC was performed once again of the trimmed DNA data. The lowest quality score of the HP126 data was at Q22 for the forward paired read and ~Q20 for the reverse paired read (with outliers ranging to Q19). For R7, the lowest score was at ~24Q for the forward paired read and ~20Q for the reverse paired read (ranging to Q19).
 
 ### NanoPore assembly
 _2024-04-12_
-De novo assembly of the NanoPore DNA data was performed with Flye.
+De novo assembly of the NanoPore DNA data was performed with Flye. The argument --nano-raw was used with our raw nanopore data, which was already provided in the project folder.
 
 ### Pilon
 _2024-04-24_
-Alignment of the raw NanoPore reads to the Flye assembly was performed with bwa, of which the output alignment was used as an input for Pilon together with the Flye assembly. 
+Alignment of the raw DNA reads from Illumina to the Flye assembly was performed with bwa, of which the output alignment was used as an input for Pilon together with the Flye assembly. First, the assembled NanoPore genome was indexed and aligned against the DNA Illumina reads with the high-performance BWA-mem algorithm which has a requirement of sequence reads ranging from 70-100 bp. Then, the alignment was sorted and converted to bam. In Pilon, the --genome argument took the NanoPore assembly, -bam took the alignment and --output created the final improved assembly. This was therefore done as a part of the improvement of the NanoPore assembly, through correction with the high-quality reads from Illumina. 
 
 ### QUAST
 _2024-05-02_
