@@ -51,7 +51,7 @@ Alignment of the raw DNA reads from Illumina to the Flye assembly was performed 
 
 ### QUAST
 _2024-05-02_
-The evaluation of the polished HP126 assembly was done with QUAST. Some important metrics from the summary report:
+The evaluation of the polished HP126 assembly was done with QUAST. The -r argument took the reference genome file, which was provided in the project folder and the --large argument was also added for the inclusion of optimal parameters when analyzing larger genomes. Not sure if this parameter was actually needed in our case, as I later realized it is usually used for eukaryotes. Some important metrics from the summary report:
 * Total number of bases in the assembly: **8772161**
 * Total number of contigs in the assembly: **4**
 * Length of the largest contig: **6996127**
