@@ -101,4 +101,20 @@ The raw RNA reads were mapped against a reference genome, which was the HP126 as
 
 ### Read count
 _2024_08_25_
-The RNA reads mapped against each gene was counted using HTSeq, where the output from the previous analysis step was used as an input. The .gff file from the annotation step includes CDS (coding sequence) and an ID attribute, so the option -t <feature type> was set to CDS and -i <id attribute> was set to ID.
+The RNA reads mapped against each gene was counted using HTSeq, where the output from the previous analysis step was used as an input. The .gff file from the annotation step includes CDS (coding sequence) and an ID attribute, so the option -t <feature type> was set to CDS and -i <id attribute> was set to ID. The read count was done for each sample in strain HP126 and R7.
+
+### Differential expression analysis
+_2024_08_25_
+The output from the HTSeq analysis (count data) were .txt files that were downloaded locally and read into R studio. The data was prepared for a differential expression analysis with the package DESeq2. The different conditions were "wildtype" and "mutant", representing R7 and HP126 respectively. A DEseq dataset object was created, using the count data that was merged into a list, column names and the different conditions in the DESeqDataSetFromMatrix function. This object was used as an input for the dds function and The DESeq2 analysis could be performed. A few of the first genes had 0 counts, so the results were first printed ordered by the p-value just to get an idea of what it looks like:
+
+_log2 fold change (MLE): condition wildtype vs mutant_ 
+_Wald test p-value: condition wildtype vs mutant_
+_DataFrame with 6 rows and 6 columns_
+   baseMean log2FoldChange     lfcSE      stat       pvalue         padj
+  <numeric>      <numeric> <numeric> <numeric>    <numeric>    <numeric>
+1   1514.64       -6.50752  0.195774  -33.2399 2.85378e-242 2.07156e-238
+2   9626.72       -5.04812  0.151997  -33.2120 7.22037e-242 2.62063e-238
+3   2188.35        5.42331  0.167966   32.2882 1.02438e-228 2.47866e-225
+4   7003.18       -5.67863  0.185497  -30.6130 8.21108e-206 1.49011e-202
+5   2381.03        5.31001  0.176292   30.1204 2.61601e-199 3.79792e-196
+6   1079.56       -5.60400  0.192842  -29.0601 1.14690e-185 1.38756e-182
