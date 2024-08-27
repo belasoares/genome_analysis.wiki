@@ -116,7 +116,7 @@ Here, we are mainly interested in the log2FoldChange and pvalue columns. The log
 
 A volcano plot was also conducted in R to visualize the genes.
 
-![image](https://github.com/user-attachments/assets/3e0c6bcd-0878-4d56-a5c5-7250f29dc14b)
+![image](https://github.com/user-attachments/assets/fe314f6b-877c-4c8c-81c7-57da8480465e)
 
 _Figure 6._ Volcano plot where the X-axis represents the fold change between two conditions on a log2 scale, and the Y-axis the negative logarithm (base 10) of the p-value from the statistical test. Each data point represents a gene.
 
