@@ -128,6 +128,28 @@ _Figure 7._ Volcano plot where the X-axis represents the fold change between two
 
 At the level where the data points become red or blue represents the significant threshold 0.05, where points that reside higher in the plot are increasingly statistically significant. Those that are to the right of the plot (red) show the genes that are supposedly significantly upregulated in the mutant, and the points to the left of the plot (blue) show the genes that are downregulated. The points that reside the highest in the plot have the lowest p-values and may represent the genes that are the most involved in the the production of oxytetracycline. We are therefore not as interested in the genes that reside in clusters near zero in the plot, even though they may be right above the threshold. These genes would require further analyses to validate their functions and whether they are actually involved in the oxytetracycline production. We can at least confirm that the labelled outliers are the same genes that we obtained from the statistical test in the previous table.
 
+GHHFKCOO_01809
+gene=snpA_1
+product=Extracellular small neutral protease
+
+GHHFKCOO_00460
+product=hypothetical protein
+
+GHHFKCOO_06668
+Name=snpA_2;gene
+product=Extracellular small neutral protease
+
+GHHFKCOO_02447
+product=hypothetical protein
+
+GHHFKCOO_05033
+drrB_6
+product=Daunorubicin/doxorubicin resistance ABC transporter permease protein DrrB
+
+gene=drrA_8
+product=Daunorubicin/doxorubicin resistance ATP-binding protein DrrA 
+
+
 ### Synteny comparison
 _2024_08_26_
 Synteny comparison between the mutant assembly (HP126) and the wild-type reference genome (R7) was done using BLAST and visualizing it in Artemis Comparison Tool (ACT). Since I already have a reference genome which was provided in the project folder, I could create my own BLAST database from this reference genome. The command makeblastdb was used to do this and specifying the argument -dbtype nuc with nucl, as we want to compare the nucleotide sequences using nBLAST. Then, nBLAST was run, where the argument -query took my mutant assembly, -db took the reference database and -outfmt took 6 which outputs the results in a tabular format without any comment lines. The output contains information such as query sequence ID, mismatches, E-valie, alignment length etc. After running nBLAST, the output file was used as the comparison file together with the sequence files for the mutant assembly and the reference genome in ACT. 
