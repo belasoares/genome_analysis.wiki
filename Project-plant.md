@@ -143,6 +143,7 @@ At the level where the data points become red or blue represents the significant
 **GHHFKCOO_02447**: _Product_ = hypothetical protein
 
 **GHHFKCOO_02922**: _Product_ = hypothetical protein
+
 **GHHFKCOO_03113**: _Gene_ = bkdA_1, _Product_ = 3-methyl-2-oxobutanoate dehydrogenase subunit alpha
 
 **GHHFKCOO_06645**: _Product_ = hypothetical protein
@@ -159,6 +160,8 @@ Part of the ABC transporter complex DrrAB involved in daunorubicin and doxorubic
 Part of the ABC transporter complex DrrAB involved in daunorubicin and doxorubicin resistance. Responsible for energy coupling to the transport system. Binds ATP or GTP
 
 There is a possibility that these enzymes might be involved in one of the methabolic pathways to either oxytetracycline biosynthesis or one of its precursors. 
+
+Component of the branched-chain alpha-ketoacid dehydrogenase (BCKADH) complex, that catalyzes the overall conversion of branched-chain alpha-ketoacids to acyl-CoA and CO2.
 
 ### Synteny comparison
 _2024_08_26_
