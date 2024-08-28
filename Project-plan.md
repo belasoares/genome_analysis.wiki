@@ -112,7 +112,7 @@ The output from the HTSeq analysis (count data) were .txt files that were downlo
 _Figure 5_. 
 Output from printing the results using the head function, which returns the six first rows. 
 
-Here, we are mainly interested in the log2FoldChange and pvalue columns. The log2FoldChange estimates the fold change between the two conditions (mutant and wildtype), which is expressed in a log2 scale. If the value is negative, it is an indication that the gene is downregulated in the mutant compared to the wildtype. A positive value is in the same way an indication of an upregulated gene. The pvalue is the p-value from the Wald test, where a low p-value suggests that the observed difference in the gene expression between the mutant and wildtype strain is statistically significant. In other words, it is not likely to occur by random chance. The padj column may also be of importance, as it adjusts the p-value using the Benjamini-Hochberg adjustment which accounts for the fraction of false positives. The genes GHHFKCOO_01809, GHHFKCOO_00460, GHHFKCOO_06668 and GHHFKCOO_02447 have negative values in log2FoldChange with highly significant p-values (below 0.05), meanwhile GHHFKCOO_05033 and GHHFKCOO_05034 have positive values with highly significant p-values. These particular genes may be especially important for the production of oxytetracycline. According to the paper, the oxytetracycline gene cluster was strongly upregulated in the mutant strain HP126 with a fivefold increase on average. Since we only have the locus tags and not their annotations, we cannot safely conclude whether the most significant genes that we identified are involved in the oxytetracycline production. 
+Here, we are mainly interested in the log2FoldChange and pvalue columns. The log2FoldChange estimates the fold change between the two conditions (mutant and wildtype), which is expressed in a log2 scale. If the value is negative, it is an indication that the gene is downregulated in the mutant compared to the wildtype. A positive value is in the same way an indication of an upregulated gene. The pvalue is the p-value from the Wald test, where a low p-value suggests that the observed difference in the gene expression between the mutant and wildtype strain is statistically significant. In other words, it is not likely to occur by random chance. The padj column may also be of importance, as it adjusts the p-value using the Benjamini-Hochberg adjustment which accounts for the fraction of false positives. The genes GHHFKCOO_01809, GHHFKCOO_00460, GHHFKCOO_06668 and GHHFKCOO_02447 have negative values in log2FoldChange with highly significant p-values (below 0.05), meanwhile GHHFKCOO_05033 and GHHFKCOO_05034 have positive values with highly significant p-values. These particular genes may be especially important for the production of oxytetracycline. According to the paper, the oxytetracycline gene cluster was strongly upregulated in the mutant strain HP126 with a fivefold increase on average. 
 
 ![Skärmbild 2024-08-28 013437](https://github.com/user-attachments/assets/258c6916-4891-4743-a414-284aab4980a0)
 
@@ -126,29 +126,47 @@ A volcano plot was also conducted in R to visualize the genes.
 
 _Figure 7._ Volcano plot where the X-axis represents the fold change between two conditions on a log2 scale, and the Y-axis the negative logarithm (base 10) of the p-value from the statistical test. Each data point represents a gene.
 
-At the level where the data points become red or blue represents the significant threshold 0.05, where points that reside higher in the plot are increasingly statistically significant. Those that are to the right of the plot (red) show the genes that are supposedly significantly upregulated in the mutant, and the points to the left of the plot (blue) show the genes that are downregulated. The points that reside the highest in the plot have the lowest p-values and may represent the genes that are the most involved in the the production of oxytetracycline. We are therefore not as interested in the genes that reside in clusters near zero in the plot, even though they may be right above the threshold. These genes would require further analyses to validate their functions and whether they are actually involved in the oxytetracycline production. We can at least confirm that the labelled outliers are the same genes that we obtained from the statistical test in the previous table.
+At the level where the data points become red or blue represents the significant threshold 0.05, where points that reside higher in the plot are increasingly statistically significant. Those that are to the right of the plot (red) show the genes that are supposedly significantly upregulated in the mutant, and the points to the left of the plot (blue) show the genes that are downregulated. The points that reside the highest in the plot have the lowest p-values and may represent the genes that are the most involved in the the production of oxytetracycline. We are therefore not as interested in the genes that reside in clusters near zero in the plot, even though they may be right above the threshold. In the .gff annotation file obtained from Prokka, the locus tags can be used to identify potential genes and their gene products. For the labelled genes in the volcano plot, this is what were found: 
 
-GHHFKCOO_01809
-gene=snpA_1
-product=Extracellular small neutral protease
+**GHHFKCOO_01809**
+* _Gene_ = snpA_1
+* _Product_ = Extracellular small neutral protease
 
-GHHFKCOO_00460
-product=hypothetical protein
+**GHHFKCOO_00460**
+_Product_ = hypothetical protein
 
-GHHFKCOO_06668
-Name=snpA_2;gene
-product=Extracellular small neutral protease
+**GHHFKCOO_06668**
+* _Gene_ = snpA_2
+* _Product_ = Extracellular small neutral protease
 
-GHHFKCOO_02447
-product=hypothetical protein
+**GHHFKCOO_02447**
+* _Product_ = hypothetical protein
 
-GHHFKCOO_05033
-drrB_6
-product=Daunorubicin/doxorubicin resistance ABC transporter permease protein DrrB
+**GHHFKCOO_05033**
+* _Gene_ = drrB_6
+* _Product_ = Daunorubicin/doxorubicin resistance ABC transporter permease protein DrrB
 
-gene=drrA_8
-product=Daunorubicin/doxorubicin resistance ATP-binding protein DrrA 
+**GHHFKCOO_05034**
+* _Gene_ = drrA_8
+* _Product_ = Daunorubicin/doxorubicin resistance ATP-binding protein DrrA 
 
+**GHHFKCOO_02447**
+* _Product_ = hypothetical protein
+
+**GHHFKCOO_02922**
+* _Product_ = hypothetical protein
+
+**GHHFKCOO_03113**
+* _Gene = bkdA_1
+* _Product_ = 3-methyl-2-oxobutanoate dehydrogenase subunit alpha
+
+**GHHFKCOO_06645**
+* _Product_ = hypothetical protein
+
+**GHHFKCOO_02861**
+* _Product_ = hypothetical protein
+
+Since we only have the locus tags and not their annotations, we cannot safely conclude whether the most significant genes that we identified are involved in the oxytetracycline production. These genes would require further analyses to validate their functions and whether they are actually involved in the oxytetracycline production. We can at least confirm that the labelled outliers are the same genes that we obtained from the statistical test in the previous table.
 
 ### Synteny comparison
 _2024_08_26_
