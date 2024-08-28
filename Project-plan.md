@@ -107,7 +107,7 @@ The RNA reads mapped against each gene was counted using HTSeq, where the output
 _2024_08_25_
 The output from the HTSeq analysis (count data) were .txt files that were downloaded locally and read into R studio. The data was prepared for a differential expression analysis with the package DESeq2. The different conditions were "mutant" and "wildtype", representing HP126 and R7 respectively. A DEseq dataset object was created, using the count data that was merged into a list, column names and the different conditions in the DESeqDataSetFromMatrix function. This object was used as an input for the dds function and the DESeq2 analysis could be performed. A few of the first genes had 0 counts, so the head of the results were printed ordered by the p-value just to get an idea of what some of the most important differences may look like:
 
-![image](https://github.com/user-attachments/assets/9bdad38c-f85f-4fa2-adfb-0d8de6d3dbf7)
+![image](https://github.com/user-attachments/assets/fd725df4-43b6-47fb-91c6-10fa2f07a674)
 
 _Figure 5_. 
 Output from printing the results using the head function, which returns the six first rows. 
