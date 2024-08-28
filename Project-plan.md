@@ -116,7 +116,13 @@ Here, we are mainly interested in the log2FoldChange and pvalue columns. The log
 
 ![Skärmbild 2024-08-28 013437](https://github.com/user-attachments/assets/258c6916-4891-4743-a414-284aab4980a0)
 
-_Figure 6._ PCA plot where the X-axis explains 97% of the variance in the dataset, and the Y-axis explains 1% of the variance.
+_Figure 6._ Principal component analysis (PCA plot) where PC1 on the X-axis explains 97% of the variance in the dataset, and PC2 on the Y-axis explains 1% of the variance.
+
+The "mutant" and "wildtype" clusters are clearly separated along PC1 in the plot, which can be explained by the difference in gene expression between the two strains which further confirms our hypothesis.
+
+
+Axis label (which isn't fully visible in your screenshot). The small amount of variance explained suggests that the remaining variability in the dataset is minor compared to what PC1 captures.
+
 
 
 
