@@ -129,42 +129,42 @@ _Figure 7._ Volcano plot where the X-axis represents the fold change between two
 At the level where the data points become red or blue represents the significant threshold 0.05, where points that reside higher in the plot are increasingly statistically significant. Those that are to the right of the plot (red) show the genes that are supposedly significantly upregulated in the mutant, and the points to the left of the plot (blue) show the genes that are downregulated. The points that reside the highest in the plot have the lowest p-values and may represent the genes that are the most involved in the the production of oxytetracycline. We are therefore not as interested in the genes that reside in clusters near zero in the plot, even though they may be right above the threshold. In the .gff annotation file obtained from Prokka, the locus tags can be used to identify potential genes and their gene products. For the labelled genes in the volcano plot, this is what were found: 
 
 **GHHFKCOO_01809**
-* _Gene_ = snpA_1
-* _Product_ = Extracellular small neutral protease
+_Gene_ = snpA_1
+_Product_ = Extracellular small neutral protease
 
 **GHHFKCOO_00460**
 _Product_ = hypothetical protein
 
 **GHHFKCOO_06668**
-* _Gene_ = snpA_2
-* _Product_ = Extracellular small neutral protease
+_Gene_ = snpA_2
+_Product_ = Extracellular small neutral protease
 
 **GHHFKCOO_02447**
-* _Product_ = hypothetical protein
+_Product_ = hypothetical protein
 
 **GHHFKCOO_05033**
-* _Gene_ = drrB_6
-* _Product_ = Daunorubicin/doxorubicin resistance ABC transporter permease protein DrrB
+_Gene_ = drrB_6
+_Product_ = Daunorubicin/doxorubicin resistance ABC transporter permease protein DrrB
 
 **GHHFKCOO_05034**
-* _Gene_ = drrA_8
-* _Product_ = Daunorubicin/doxorubicin resistance ATP-binding protein DrrA 
+_Gene_ = drrA_8
+_Product_ = Daunorubicin/doxorubicin resistance ATP-binding protein DrrA 
 
 **GHHFKCOO_02447**
-* _Product_ = hypothetical protein
+_Product_ = hypothetical protein
 
 **GHHFKCOO_02922**
-* _Product_ = hypothetical protein
+_Product_ = hypothetical protein
 
 **GHHFKCOO_03113**
-* _Gene = bkdA_1
-* _Product_ = 3-methyl-2-oxobutanoate dehydrogenase subunit alpha
+_Gene = bkdA_1
+_Product_ = 3-methyl-2-oxobutanoate dehydrogenase subunit alpha
 
 **GHHFKCOO_06645**
-* _Product_ = hypothetical protein
+_Product_ = hypothetical protein
 
 **GHHFKCOO_02861**
-* _Product_ = hypothetical protein
+_Product_ = hypothetical protein
 
 Since we only have the locus tags and not their annotations, we cannot safely conclude whether the most significant genes that we identified are involved in the oxytetracycline production. These genes would require further analyses to validate their functions and whether they are actually involved in the oxytetracycline production. We can at least confirm that the labelled outliers are the same genes that we obtained from the statistical test in the previous table.
 
