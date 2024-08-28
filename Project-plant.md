@@ -143,14 +143,22 @@ At the level where the data points become red or blue represents the significant
 **GHHFKCOO_02447**: _Product_ = hypothetical protein
 
 **GHHFKCOO_02922**: _Product_ = hypothetical protein
-
 **GHHFKCOO_03113**: _Gene_ = bkdA_1, _Product_ = 3-methyl-2-oxobutanoate dehydrogenase subunit alpha
 
 **GHHFKCOO_06645**: _Product_ = hypothetical protein
 
 **GHHFKCOO_02861**: _Product_ = hypothetical protein
 
+The genes snpA_1 and snpA_2 coding for the extreacellular proteases are known to hydrolyze proteins with a preference for Tyr or Phe in the P1' position, according to UniProt. These genes were downregulated in my findings but were not mentioned in the paper. What is mentioned, is that cellular morphology has previously shown to influence oxytetracycline production in S. rimosus. Changes that were related to morphological development, cell wall composition and sporulation was observed in the paper. Whether these extracellular proteases could be involved in these changes remain unclear and would require further analysis and validation. The gene products from drrB_6 and drrA_8 are a part of the ABC transporter complex DrrAB that are involved in daunorubicin and doxorubicin resistance. DrrB is responsible for energy coupling to the transport system and binds ATP or GTP, and DrrA is probably responsible for the translocation of the substrate across the membrane according to UniProt. The genes coding for those are upregulated according to my findings, but are also not mentioned in the paper. 
 
+
+Part of the ABC transporter complex DrrAB involved in daunorubicin and doxorubicin resistance. Responsible for energy coupling to the transport system. Binds ATP or GTP 
+
+Part of the ABC transporter complex DrrAB involved in daunorubicin and doxorubicin resistance. Probably responsible for the translocation of the substrate across the membrane.
+
+Part of the ABC transporter complex DrrAB involved in daunorubicin and doxorubicin resistance. Responsible for energy coupling to the transport system. Binds ATP or GTP
+
+There is a possibility that these enzymes might be involved in one of the methabolic pathways to either oxytetracycline biosynthesis or one of its precursors. 
 
 ### Synteny comparison
 _2024_08_26_
