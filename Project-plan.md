@@ -144,13 +144,13 @@ At the level where the data points become red or blue represents the significant
 
 **GHHFKCOO_02922**: _Product_ = hypothetical protein
 
-**GHHFKCOO_03113**: Gene = bkdA_1, _Product_ = 3-methyl-2-oxobutanoate dehydrogenase subunit alpha
+**GHHFKCOO_03113**: _Gene_ = bkdA_1, _Product_ = 3-methyl-2-oxobutanoate dehydrogenase subunit alpha
 
 **GHHFKCOO_06645**: _Product_ = hypothetical protein
 
-**GHHFKCOO_02861**: Product_ = hypothetical protein
+**GHHFKCOO_02861**: _Product_ = hypothetical protein
 
-Since we only have the locus tags and not their annotations, we cannot safely conclude whether the most significant genes that we identified are involved in the oxytetracycline production. These genes would require further analyses to validate their functions and whether they are actually involved in the oxytetracycline production. We can at least confirm that the labelled outliers are the same genes that we obtained from the statistical test in the previous table.
+
 
 ### Synteny comparison
 _2024_08_26_
