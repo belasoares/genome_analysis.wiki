@@ -132,6 +132,7 @@ At the level where the data points become red or blue represents the significant
 _2024_08_26_
 Synteny comparison between the mutant assembly (HP126) and the wild-type reference genome (R7) was done using BLAST and visualizing it in Artemis Comparison Tool (ACT). Since I already have a reference genome which was provided in the project folder, I could create my own BLAST database from this reference genome. The command makeblastdb was used to do this and specifying the argument -dbtype nuc with nucl, as we want to compare the nucleotide sequences using nBLAST. Then, nBLAST was run, where the argument -query took my mutant assembly, -db took the reference database and -outfmt took 6 which outputs the results in a tabular format without any comment lines. The output contains information such as query sequence ID, mismatches, E-valie, alignment length etc. After running nBLAST, the output file was used as the comparison file together with the sequence files for the mutant assembly and the reference genome in ACT. 
 
+
 ![image](https://github.com/user-attachments/assets/7398954b-a00d-4ac1-9b47-3e1986c7be97)
 
 _Figure 8._ Visualization of the synteny comparison between the mutant assembly HP126 and the reference genome R7 in ACT. The light red lines indicate synteny between the genomes and the blue lines indicate inversions.
